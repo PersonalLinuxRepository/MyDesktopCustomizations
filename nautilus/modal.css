@@ -1,0 +1,42 @@
+/* Само окно модалки */
+window.dialog,
+window.background.dialog {
+    background-color: rgba(10, 15, 35, 0.96);
+    border-radius: 18px;
+}
+
+/* Заголовок */
+window.dialog .title {
+    color: #89b4fa;
+    font-weight: bold;
+}
+
+/* Основной текст */
+window.dialog label {
+    color: #cdd6f4;
+}
+
+/* Все кнопки */
+window.dialog button {
+    border-radius: 10px;
+    min-height: 36px;
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+/* Обычная кнопка */
+window.dialog button:not(.destructive-action) {
+    background-color: rgba(49,50,68,0.8);
+    color: #cdd6f4;
+}
+
+/* Опасная кнопка */
+window.dialog button.destructive-action {
+    background-color: rgba(243,139,168,0.85);
+    color: #11111b;
+}
+
+/* Hover */
+window.dialog button:hover {
+    background-color: rgba(137,180,250,0.35);
+}

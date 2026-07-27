@@ -1,0 +1,11 @@
+@import url('colors.css');
+
+.overlay-indicator,
+.overlay-indicator > box,
+.floating-bar,
+.floating-bar > box {
+    border:none;
+    box-shadow: none;
+    outline:none;
+    background: @toast; 
+}

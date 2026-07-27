@@ -1,0 +1,50 @@
+
+/* Main window */
+@define-color nautilus_window_color rgba(5,9,24,0.55);
+@define-color nautilus_leftpanel_color rgba(10,15,35,0.75);
+@define-color nautilus_gridview_color rgba(25, 25, 50, 0.50);
+@define-color nautilus_view_background rgba(5, 9, 24, 0.50);
+@define-color nautilus_viewchild_hover rgba(65, 85, 160, 0.30);
+@define-color nautilus_viewchild_select rgba(75, 55, 170, 0.38);
+@define-color toast rgba(25, 25, 50, 0.70);
+
+
+/* Sidebar glass gradient */
+@define-color sidebar_bg_gradient_start rgba(22, 35, 70, 0.65);
+@define-color sidebar_bg_gradient_mid rgba(10, 15, 35, 0.78);
+@define-color sidebar_bg_gradient_end rgba(25, 18, 55, 0.55);
+
+/* Sidebar shadows */
+@define-color sidebar_inset_highlight rgba(255,255,255,0.06);
+@define-color sidebar_inset_shadow rgba(0,0,0,0.25);
+
+
+/* Selected item */
+@define-color sidebar_item_selected_start rgba(35,45,80,0.32);
+@define-color sidebar_item_selected_end rgba(18,24,51,0.714);
+
+@define-color sidebar_item_selected_shadow rgba(0,0,0,0.35);
+@define-color sidebar_item_selected_glow rgba(120,150,220,0.08);
+
+
+/* Popover surface */
+@define-color popover_background rgba(10,15,35,0.75);
+@define-color popover_border rgba(10,15,35,0.85);
+
+/* Popover interaction states */
+@define-color popover_hover_background rgba(90,110,220,0.25);
+@define-color popover_active_background rgba(90,100,220,0.35);
+
+
+/* Entry surfaces */
+@define-color surface_entry rgba(15, 25, 60, 0.75);
+@define-color surface_entry_focus rgba(25, 35, 80, 0.8);
+
+/* Entry states */
+@define-color border_entry_focus rgba(120, 140, 255, 0.5);
+
+/* Color text workspace */
+@define-color workspace_color_text #52a8ff;
+
+/* Indicator */
+@define-color toast rgba(25, 25, 50, 0.70);

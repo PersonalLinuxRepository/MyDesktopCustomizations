@@ -1,0 +1,38 @@
+@import url('colors.css');
+
+/* Top central area */
+columnview > header,
+columnview header {
+  background: @nautilus_leftpanel_color; 
+  color: @workspace_color_text;
+}
+
+/* central area */
+listview row{
+    padding:0px;
+    margin:0px;
+}
+
+.view,
+iconview,
+gridview,
+flowbox {
+  background: @nautilus_gridview_color;
+}
+
+.view {
+  background: @nautilus_view_background;
+}
+
+listview row:selected {
+    background: rgba(40, 75, 160, 0.38);
+    border-radius: 2px;
+}
+
+gridview child:hover{
+  background: @nautilus_viewchild_hover;
+}
+
+gridview child:selected {
+  background: @nautilus_viewchild_select;
+}

@@ -1,0 +1,15 @@
+@import url('colors.css');
+
+entry {
+    box-shadow: none;
+    outline: none;
+}
+
+headerbar entry {
+    background: @surface_entry;
+}
+
+entry:focus {
+    border-color: @border_entry_focus;
+    background: @surface_entry_focus;
+}

@@ -1,0 +1,26 @@
+@import url('colors.css');
+
+popover,
+popover > contents {
+    background: @popover_background;
+    border-radius: 12px;
+    border: 1px solid @popover_border;
+    box-shadow: none;
+}
+
+popover modelbutton {
+    min-height: inherit;
+    padding: 8px 14px;
+}
+
+popover modelbutton:hover {
+    border-radius: 0;
+    outline: none;
+    background: @popover_hover_background;
+}
+
+popover modelbutton:checked {
+    border-radius: 0;
+    outline: none;
+    background: @popover_active_background;
+}

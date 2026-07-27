@@ -1,0 +1,24 @@
+@import url('colors.css');
+
+.nautilus-window {
+  background: @nautilus_window_color;
+}
+
+.nautilus-window label {
+  color: @workspace_color_text;
+}
+
+.nautilus-window headerbar:backdrop {
+  box-shadow: none;
+}
+
+.nautilus-window headerbar box {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  background: @nautilus_leftpanel_color;
+}
+
+.nautilus-window separator {
+    background: transparent;
+    min-height: 0;
+}
